@@ -1,0 +1,52 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 2rem;
+    padding: 2rem;
+}
+
+.box {
+    width: 800px;
+    height: 300px;
+    background-color: #c499b8;
+    border-radius: 30px;
+    padding: 2rem;
+    scroll-snap-type: x mandatory;
+    scroll-snap-align: center;
+ }
+
+.fin{
+    padding-top:3rem;
+}
+
+.flex {
+    display: flex;
+    gap: 2rem;
+}
+
+.adress {
+ gap: 2rem;
+}
+
+.flex-col{
+    display:flex;
+    flex-direction: column;
+}
+
+.logo {
+    width: 70px;
+}
+
+.slider {
+    display: flex;
+    gap: 2rem;
+    overflow: hidden;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    scroll-snap-align: center;
+    scrollbar-width: thin;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
